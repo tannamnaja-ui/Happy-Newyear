@@ -1,0 +1,21 @@
+{
+  "name": "bms-happy-newyear",
+  "version": "1.0.0",
+  "description": "ปรับตั้งค่าการใช้งานเมื่อขึ้นปีใหม่ สำหรับ HOSxP XE และ HOSxP V3",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.22.3",
+    "mysql2": "^3.27.0",
+    "pg": "^8.23.1",
+    "tweetnacl": "^1.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
